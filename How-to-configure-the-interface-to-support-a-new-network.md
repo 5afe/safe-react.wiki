@@ -1,4 +1,3 @@
-# How to configure the interface to support a new network
 ## Basic requirements
 ### Network details
 
