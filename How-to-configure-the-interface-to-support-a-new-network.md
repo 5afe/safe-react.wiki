@@ -54,15 +54,15 @@ Some resources are necessary in order to be able to efficiently test the interfa
   * If not available after talking with finance, use the faucet/bridge to convert mainnet funds to specific network funds.
   * More information in how to get funds can be found here https://github.com/gnosis/safe/wiki/How-to-get-funds-for-L2-sidechains
 * Create a safe where all the team can be added with funds available.
-* Smart contracts for testing
-  * There is a private repo at `/wallets/gnosis-safe-qa/` with some example contracts
-  * Mintable ERC20 smart contract
-  * Mintable ERC721 smart contract
-  * Smart contract compatible with decoding
+* Smart contracts for testing:
+  * There is a private repo at `/wallets/gnosis-safe-qa/` with some example contracts.
+  * Mintable ERC20 smart contract.
+  * Mintable ERC721 smart contract.
+  * Smart contract compatible with decoding.
   * More information can be found in this guide https://github.com/gnosis/safe/wiki/How-to-deploy-a-mintable-TestNFT
-* Automatic scripts for populating a safe
+* Automatic scripts for populating a safe.
   * https://github.com/gnosis/safe-tasks/
-* Ideally e2e tests should pass on every network
+* Ideally e2e tests should pass on every network.
   * https://github.com/gnosis/safe-react-e2e-tests
 
 ## Desired Requirements (2nd iteration)
