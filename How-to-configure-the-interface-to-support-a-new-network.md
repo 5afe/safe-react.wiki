@@ -59,6 +59,7 @@ Some resources are necessary in order to be able to efficiently test the interfa
  * Mintable ERC20 smart contract
  * Mintable ERC721 smart contract
  * Smart contract compatible with decoding
+ * More information can be found in this guide https://github.com/gnosis/safe/wiki/How-to-deploy-a-mintable-TestNFT
 * Automatic scripts for populating a safe
   * https://github.com/gnosis/safe-tasks/
 * Ideally e2e tests should pass on every network
